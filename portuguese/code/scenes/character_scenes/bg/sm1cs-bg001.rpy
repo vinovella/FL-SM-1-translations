@@ -1,4 +1,4 @@
-    # game/code/scenes/character_scenes/bg/sm1cs-bg001.rpy:24
+# game/code/scenes/character_scenes/bg/sm1cs-bg001.rpy:24
 translate portuguese sm1cs_bg001_ba263eeb:
 
     # mc "Oh, hey! Funny running into you here!"
